@@ -1,0 +1,46 @@
+pipeline {
+    agent any
+
+    options {
+        timestamps()
+    }
+
+    environment {
+        APP_IMAGE = 'habit-tracker'
+    }
+
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Maven Test') {
+            steps {
+                sh 'mvn clean test'
+            }
+        }
+
+        stage('Docker Build') {
+            steps {
+                sh '''
+                    docker build -t ${APP_IMAGE}:${BUILD_NUMBER} .
+                    docker images ${APP_IMAGE}
+                '''
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Habit Tracker CI pipeline completed successfully!'
+        }
+        failure {
+            echo 'Habit Tracker CI pipeline failed. Check the stage logs.'
+        }
+        always {
+            echo 'Habit Tracker pipeline execution finished.'
+        }
+    }
+}
