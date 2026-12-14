@@ -1,0 +1,23 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Docker backups
+*.backup
+*.tar.gz
+
+# Jenkins backups
+jenkins_home*
