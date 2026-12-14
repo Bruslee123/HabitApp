@@ -8,10 +8,15 @@ COPY src ./src
 
 RUN mvn -B clean package
 
-# Stage 2: Lightweight Java runtime
+# Stage 2: Java runtime
 FROM eclipse-temurin:21-jre-jammy
 
 WORKDIR /app
+
+# Update Ubuntu packages to include available security fixes
+RUN apt-get update && \
+    apt-get upgrade -y && \
+    rm -rf /var/lib/apt/lists/*
 
 # Create a non-root application user
 RUN groupadd --system app && \
