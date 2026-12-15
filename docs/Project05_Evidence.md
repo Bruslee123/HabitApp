@@ -1,41 +1,89 @@
 # Project-05: Java Habit Tracker — Execution Evidence
 
 ## Project Overview
-Java 21, Spring Boot, Maven, Docker, Jenkins, SonarQube, and Trivy.
+
+A Java 21 Spring Boot application deployed to Kubernetes using an automated CI/CD and GitOps workflow.
+
+Technology stack:
+- Java 21 and Spring Boot 4.2.0
+- Maven
+- Git and GitHub
+- Jenkins
+- SonarQube
+- Docker
+- Trivy
+- Docker Hub
+- Helm
+- Argo CD
+- Kubernetes and Minikube
 
 ## Evidence Included
 
 ### Application and Maven
-- Project structure
-- Maven version
-- Maven test and package results
-- Spring Boot API execution
+- Project structure and Java/Maven setup
+- Maven clean test and package results
+- Generated Spring Boot JAR
+- REST API execution and HTTP 200 validation
 
 ### Docker
-- Dockerfile and Docker configuration
+- Multi-stage Dockerfile
 - Docker image build
-- Running Docker container
+- Running container
 - Application API validation
 
-### Jenkins
-- Jenkins job configuration
+### Jenkins CI Pipeline
+- Jenkins installation and job configuration
 - Jenkinsfile and GitHub integration
-- Jenkins pipeline build execution
-- Successful pipeline execution
+- Maven tests
+- SonarQube analysis
+- Docker image build
+- Trivy security scanning
 
 ### SonarQube
-- SonarQube configuration
-- Project dashboard
+- Jenkins SonarQube configuration
+- HabitApp project dashboard
 - Analysis results
 
 ### Trivy Security
-- Initial vulnerability scan
-- Security remediation
-- Final zero HIGH and CRITICAL vulnerabilities scan
+- Initial vulnerability findings
+- Spring Boot and runtime image remediation
+- Final zero HIGH and CRITICAL vulnerability results
 
-### Final Validation
-- Jenkins Build #4 successful
-- Docker application test successful
-- 46 execution screenshots included
+### Docker Hub and GitOps
+- Docker Hub image publishing
+- Jenkins Build #5 success
+- Automated Helm values image-tag update
+- GitHub GitOps commit
 
-All screenshots are available in the `docs/Project05_Screenshots/` directory.
+### Helm and Argo CD
+- Helm chart configuration and validation
+- Argo CD application configuration
+- Automated synchronization
+- Synced and Healthy application status
+
+### Kubernetes and Minikube
+- Habit Tracker deployment
+- Two running application replicas
+- ClusterIP service
+- Rolling update and rollback validation
+- Application logs and resource metrics
+- REST API HTTP 200 validation
+
+## Final Validation
+
+- Jenkins Build #5: SUCCESS
+- Trivy: zero HIGH and CRITICAL findings in the validated image
+- Docker Hub publishing: completed through Jenkins pipeline
+- GitOps update: pushed successfully to GitHub
+- Argo CD: Synced and Healthy
+- Kubernetes deployment: 2/2 replicas available
+- Application API: HTTP 200
+- Kubernetes CPU and memory metrics: available
+
+## Screenshot Directory
+
+Screenshots are maintained in:
+
+`docs/Project05_Screenshots/`
+
+The existing screenshot collection documents the initial application, Docker, Jenkins, SonarQube and Trivy milestones. Additional screenshots for Docker Hub, GitOps, Helm, Argo CD and Kubernetes final validation will be added during final evidence organization.
