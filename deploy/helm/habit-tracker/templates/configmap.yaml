@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: habit-tracker-config
+data:
+  SPRING_APPLICATION_NAME: {{ .Values.application.name | quote }}
+  SERVER_PORT: {{ .Values.application.port | quote }}

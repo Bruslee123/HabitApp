@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: habit-tracker
+  labels:
+    app.kubernetes.io/name: habit-tracker
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app.kubernetes.io/name: habit-tracker
+  ports:
+    - name: http
+      protocol: TCP
+      port: {{ .Values.service.port }}
+      targetPort: {{ .Values.service.targetPort }}
