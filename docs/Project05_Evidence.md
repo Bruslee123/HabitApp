@@ -86,4 +86,8 @@ Screenshots are maintained in:
 
 `docs/Project05_Screenshots/`
 
-The existing screenshot collection documents the initial application, Docker, Jenkins, SonarQube and Trivy milestones. Additional screenshots for Docker Hub, GitOps, Helm, Argo CD and Kubernetes final validation will be added during final evidence organization.
+The complete chronological screenshot collection contains 75 screenshots, numbered 01-67, documenting the application, Docker, Jenkins, SonarQube, Trivy, Docker Hub, Helm, Argo CD, GitOps and Kubernetes deployment milestones.
+
+The additional evidence (screenshots 39-67) covers Minikube setup, Helm validation, Docker Hub publishing, Jenkins GitOps pipeline execution, Argo CD synchronization, Kubernetes operations, monitoring, rollback and final application validation.
+
+See the [Screenshot Evidence Index](Project05_Screenshots/README.md) for the complete screenshot list.
