@@ -3,7 +3,7 @@ replicaCount: 2
 image:
   repository: docker.io/udaybrus123/habit-tracker
   pullPolicy: IfNotPresent
-  tag: "jenkins-5"
+  tag: jenkins-5-ci
 
 service:
   type: ClusterIP
